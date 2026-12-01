@@ -1,0 +1,76 @@
+.contact-section {
+  margin-block: 2rem;
+  text-align: start;
+}
+
+.contact-section .contact-form {
+  max-width: 34rem;
+}
+
+.contact-form fieldset {
+  border: 0;
+  margin: 0;
+  min-inline-size: 0;
+  padding: 0;
+}
+
+.contact-form label {
+  display: block;
+  font-weight: 600;
+  margin-top: .75rem;
+}
+
+.contact-form input[type="email"],
+.contact-form textarea {
+  background: #fff;
+  border: 1px solid #777;
+  border-radius: .25rem;
+  box-sizing: border-box;
+  color: #222;
+  display: block;
+  font: inherit;
+  margin: .25rem 0 0;
+  padding: .5rem .65rem;
+  width: 100%;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  background: var(--contact-button, #244566);
+  border: 1px solid transparent;
+  border-radius: .25rem;
+  color: #fff;
+  cursor: pointer;
+  display: inline-block;
+  font: inherit;
+  font-weight: 600;
+  margin-top: 1rem;
+  min-height: 44px;
+  padding: .5rem .85rem;
+}
+
+.contact-form button[aria-disabled="true"],
+.contact-form button:disabled {
+  cursor: default;
+  opacity: .7;
+}
+
+.contact-form :is(input, textarea, button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.contact-form button:focus-visible {
+  outline-color: var(--contact-button, #244566);
+}
+
+.contact-form [hidden] {
+  display: none !important;
+}
+
+.contact-form [role="status"] {
+  margin-top: .5rem;
+}
